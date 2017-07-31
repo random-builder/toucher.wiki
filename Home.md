@@ -1,1 +1,2 @@
-Welcome to the fsr-endstop wiki!
+
+Check relevant pages ->
