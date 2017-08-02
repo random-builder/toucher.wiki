@@ -84,7 +84,7 @@ T@340097   | L=224  | C0 S= 331/0 | C1 S= 315/0 | C2 S= 335/1 | C3 S= 310/0 |
 
 ```
   #define USER_DESC_1 "Auto Home"
-  #define USER_GCODE_1 "G28 X0 Y0 \n G90 \n G0 X100 Y100 F3000 \n G28 Z0 \n"
+  #define USER_GCODE_1 "G28 X0 Y0" "\n" "G90" "\n" "G0 X100 Y100 F3000" "\n" "G28 Z0"
 ```
 
 observe two Z-homing events, first long and then short:
@@ -114,7 +114,7 @@ cmd> log fsr event
 
 ```
   #define USER_DESC_2 "Auto Level"
-  #define USER_GCODE_2 "G28 Z0 \n G29 P1 \n G29 T \n"
+  #define USER_GCODE_2 "G28 Z0" "\n" "G29 P1" "\n" "G29 T"
 ```
 
 observe multiple leveling events:

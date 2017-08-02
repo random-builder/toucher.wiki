@@ -30,10 +30,10 @@
 #if ENABLED(CUSTOM_USER_MENUS)
 
   #define USER_DESC_1 "Auto Home"
-  #define USER_GCODE_1 "G28 X0 Y0 \n G90 \n G0 X100 Y100 F3000 \n G28 Z0 \n"
-  
+  #define USER_GCODE_1 "G28 X0 Y0" "\n" "G90" "\n" "G0 X100 Y100 F3000" "\n" "G28 Z0"
+
   #define USER_DESC_2 "Auto Level"
-  #define USER_GCODE_2 "G28 Z0 \n G29 P1 \n G29 T \n"
+  #define USER_GCODE_2 "G28 Z0" "\n" "G29 P1" "\n" "G29 T"
 ```
 
 ### Notes
