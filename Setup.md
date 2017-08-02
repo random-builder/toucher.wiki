@@ -43,10 +43,9 @@ cmd >
 
 ### Enable logging for fsr events and fsr stats
 
-type commands:   
+type command:   
 ```
-cmd> log fsr event
-cmd> log fsr stats
+cmd> log mode 62
 ```
 
 observe controller starts to print fsr stats:
@@ -106,8 +105,7 @@ T@353102   | L=226  | C0 S= 419/0 | C1 S= 401/0 | C2 S= 521/0 | C3 S= 400/0 |
 
 type commands:
 ```
-cmd> log fsr off
-cmd> log fsr event
+cmd> log mode 30
 ```
 
 ### Issue custom command/auto-level 
