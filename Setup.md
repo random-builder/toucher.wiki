@@ -60,9 +60,9 @@ T@544522   | L=224  | C0 S=1023/0 | C1 S=1023/0 | C2 S=1023/1 | C3 S=1023/0 |
 - place glass sheet on the plate, open hands
 - place 300 g weight on the glass, in the center
 - use aluminum foil shim on one channel to equalize all 4 points
-- remove weight
+- remove weight, close hands (move socket on the rail to have hand grab the glass)
 
-adjust rail screws to even S reading 600 +- 100 among all 4 channels:
+adjust rail screws to show even S reading of 600 +- 100 among all 4 channels:
 ```
 T@742515   | L=224  | C0 S= 568/0 | C1 S= 680/0 | C2 S= 653/1 | C3 S= 521/0 | 
 T@743518   | L=224  | C0 S= 569/1 | C1 S= 680/0 | C2 S= 654/0 | C3 S= 522/0 | 
@@ -71,7 +71,7 @@ T@744522   | L=225  | C0 S= 567/0 | C1 S= 681/0 | C2 S= 654/0 | C3 S= 522/0 |
 
 ### Heat bed to maximum fsr temperature @ 85C
 
-adjust rail screws to even S reading 300 +- 50 among all 4 channels:
+adjust rail screws to show even S reading of 300 +- 50 among all 4 channels:
 ```
 T@338088   | L=224  | C0 S= 332/1 | C1 S= 316/0 | C2 S= 336/0 | C3 S= 311/0 | 
 T@339093   | L=224  | C0 S= 331/0 | C1 S= 315/0 | C2 S= 335/0 | C3 S= 311/0 | 
@@ -90,7 +90,6 @@ observe two Z-homing events, first long and then short:
 T@347106   | L=224  | C0 S= 428/0 | C1 S= 410/1 | C2 S= 530/1 | C3 S= 408/0 | 
 T@348112   | L=224  | C0 S= 428/1 | C1 S= 409/1 | C2 S= 530/0 | C3 S= 407/0 | 
 B@349091   | C0 F= 421/2  S= 427/1  D=-6  | C1 F= 404/1  S= 408/1  D=-4  | C2 F= 526/1  S= 529/1  D=-3  | C3 F= 401/1  S= 406/1  D=-5  | 
-T@349124   | L=232  | C0 S= 427/1 | C1 S= 408/1 | C2 S= 529/1 | C3 S= 406/1 | 
 E@349150   | P=59   | 
 T@350097   | L=226  | C0 S= 425/1 | C1 S= 406/1 | C2 S= 526/1 | C3 S= 405/1 | 
 T@351095   | L=225  | C0 S= 422/1 | C1 S= 405/1 | C2 S= 524/1 | C3 S= 404/1 | 
@@ -102,7 +101,7 @@ T@353102   | L=226  | C0 S= 419/0 | C1 S= 401/0 | C2 S= 521/0 | C3 S= 400/0 |
 
 ### Enalbe logging for fsr events only
 
-type commands:
+type command:
 ```
 cmd> log mode 30
 ```
@@ -114,7 +113,7 @@ cmd> log mode 30
   #define USER_GCODE_2 "G28 Z0" "\n" "G29 P1" "\n" "G29 T"
 ```
 
-observe multiple leveling events:
+observe multiple leveling events corresponding to each touch:
 ```
 B@773933   | C0 F= 330/0  S= 333/1  D=-3  | C1 F= 297/0  S= 302/1  D=-5  | C2 F= 340/0  S= 349/1  D=-9  | C3 F= 316/0  S= 317/1  D=-1  | 
 E@773963   | P=30   | 
@@ -148,14 +147,13 @@ Recv: (0,0)                            (200,0)
 Recv: (0,0)                             (4,0)
 ```
 
-### Configure initial z offset
+### Configure initial z-offset
 
-this adapts for controller systemic error and filament tolerance for "squish"
+this corrects for controller systemic error
 
 insert into octopi gcode scripts:
 ```
-; M851 Z+0.075 ; probe offset PLA
-M851 Z+0.150 ; probe offset NYLON
+M851 Z+0.075 ; probe offset
 ```
 
 ### Use burn-in
@@ -164,5 +162,3 @@ it may require several warmup / cooldown cycles with adjustments
 for sensors/mounts to stabilize value ranges;
 also, over time difference between values in hot and cold states
 will also shrink
- 
-
