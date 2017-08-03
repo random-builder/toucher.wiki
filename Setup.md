@@ -27,15 +27,14 @@ target values for leveling pulse duration P:
 
 observe initial connect prompt:
 ```
-make: Jul 31 2017 19:13:26
-form=8
+make: Aug  2 2017 18:50:15
+form=10
 fsr_fast=4
 fsr_slow=7
 fsr_lo=7
 fsr_hi=14
 fsr_inv=1
-log_fsr_event=0
-log_fsr_stats=0
+log_mode=0
 srv_ini_clr=0
 ---
 cmd >
