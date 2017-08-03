@@ -29,9 +29,9 @@ are combined to produce the `fast average`
 and `fsr_slow` controls how many "fast averaged cycles"
 are combined to produce the `slow average`
  
-`slow average` establishes signal baseline, which will drift with temperature and time
+`slow average` establishes signal baseline, which will `drift` with temperature and time
  
-`fast average` when compared to `slow average` is the basis for signal detection
+`fast average` when compared to `slow average` is the `delta` basis for signal detection
  
 you may develop better intuition about these values by changing them and observing logs
  
