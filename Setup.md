@@ -147,7 +147,7 @@ Recv: (0,0)                            (200,0)
 Recv: (0,0)                             (4,0)
 ```
 
-### Configure initial z-offset
+### Configure z-offset
 
 this corrects for controller systemic error
 
