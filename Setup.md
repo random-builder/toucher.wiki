@@ -153,7 +153,7 @@ this corrects for controller systemic error
 
 insert into octopi gcode scripts:
 ```
-M851 Z+0.075 ; probe offset
+M851 Z+0.05 ; probe offset
 ```
 
 ### Use burn-in
