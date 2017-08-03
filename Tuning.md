@@ -1,3 +1,4 @@
+default fsr parameters should work in most cases, tuning is optional
 
 ## Tuning Parameters
 
