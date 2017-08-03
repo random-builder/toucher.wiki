@@ -98,7 +98,7 @@ periodic stats from fsr averages:
 ```
 T@347106   | L=224  | C0 S= 428/0 | C1 S= 410/1 | C2 S= 530/1 | C3 S= 408/0 | 
 ```
-mean the following:
+legend:
 - `T@347106` : time stamp, milliseconds since restart
 - `L=224` : loop time or sample period, microseconds
 - `C0 S= 428/0` : each channel: (slow average) / (slow deviation)
@@ -108,7 +108,7 @@ on-demand event logging of fsr averages:
 B@351647   | C0 F= 416/1  S= 421/2  D=-5  | C1 F= 400/1  S= 404/1  D=-4  | C2 F= 518/1  S= 523/2  D=-5  | C3 F= 397/1  S= 403/1  D=-6  | 
 E@351672   | P=25   | 
 ```
-mean the following:
+legend:
 - `B@351647` : beginning of detected plate touch
 - `G=14` : summary trigger value at the event
 - `C0 F= 416/1  S= 421/2  D=-5` : for each channel:
