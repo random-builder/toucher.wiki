@@ -23,7 +23,7 @@ target values for leveling pulse duration P:
 
 * upload firmware via octopi with `script/octopi-m168.sh`
 
-* connect serial terminal session to the arduino nano with `script/terminal.sh`
+* on octopi, open terminal session to the arduino nano with `script/terminal.sh`
 
 observe initial connect prompt:
 ```
