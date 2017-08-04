@@ -93,6 +93,8 @@ B@6277     | C0 F=1021/1  S=1021/1  D=+0  | C1 F=1013/2  S=1014/1  D=-1  | C2 F=
 E@6285     | P=8    | 
 ```
 
+### Legend
+
 periodic stats from fsr averages:
 ```
 T@347106   | L=224  | C0 S= 428/0 | C1 S= 410/1 | C2 S= 530/1 | C3 S= 408/0 | 
