@@ -93,9 +93,9 @@ B@6277     | C0 F=1021/1  S=1021/1  D=+0  | C1 F=1013/2  S=1014/1  D=-1  | C2 F=
 E@6285     | P=8    | 
 ```
 
-### Legend
+### Field Legend
 
-periodic stats from fsr averages:
+#### periodic stats from fsr averages:
 ```
 T@347106   | L=224  | C0 S= 428/0 | C1 S= 410/1 | C2 S= 530/1 | C3 S= 408/0 | 
 ```
@@ -104,7 +104,7 @@ legend:
 - `L=224` : loop time or sample period, microseconds
 - `C0 S= 428/0` : each channel: (slow average) / (slow deviation)
 
-on-demand event logging of fsr averages:
+#### on-demand event logging of fsr averages:
 ```
 B@351647   | C0 F= 416/1  S= 421/2  D=-5  | C1 F= 400/1  S= 404/1  D=-4  | C2 F= 518/1  S= 523/2  D=-5  | C3 F= 397/1  S= 403/1  D=-6  | 
 E@351672   | P=25   | 
